@@ -25,6 +25,7 @@ I am a fourth-year Ph.D. candidate in the [Department of Computer Science](https
 
 
 # 🔥 News 
+- *2026.12*: &nbsp;🎉🎉 Our paper FlowPlanar-SLAM is accepted to **AAAI 2027**!
 - *2026.04*: &nbsp;🎉🎉 I won the **Michael E. Conrad Award** in the academic year 2025-2026 (The sole awardee among graduates in the Department of Computer Science, Wayne State University)!
 - *2026.03*: &nbsp;🎉🎉 I will join Amazon as an Applied Scientist Intern this summer!
 - *2026.03*: &nbsp;🎉🎉 I won the **Graduate Student Professional Travel Award**!
