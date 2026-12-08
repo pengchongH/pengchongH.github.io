@@ -38,6 +38,29 @@ I am a fourth-year Ph.D. candidate in the [Department of Computer Science](https
 
 # 📝 Publications 
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><video src="images/FlowPlanar-SLAM.mp4" 
+             autoplay loop muted playsinline 
+             style="width:100%; height:auto;">
+      </video></div></div>
+<div class='paper-box-text' markdown="1">
+
+<strong>RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations</strong><br>
+    <!-- Author list -->
+    <em>
+      <strong><a href="https://pengchongh.github.io/" target="_blank">Pengchong Hu</a></strong>, 
+      <a href="https://h312h.github.io/" target="_blank">Zhizhong Han</a>
+    </em><br>
+    <i>AAAI, 2027</i><br>
+    <a href="https://arxiv.org/abs/2612.11255">[Paper]</a>
+    <a href="https://machineperceptionlab.github.io/FlowPlanar-SLAM-Project/" style="margin-left: 10px;">[Project]</a>
+    <a href="https://github.com/MachinePerceptionLab/FlowPlanar-SLAM" style="margin-left: 10px;">[Code]</a>
+</div>
+</div>
+
+
+
+
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026</div><img src="images/SGAD-SLAM.png" 
              style="width:100%; height:auto;"/>
       </div></div>
