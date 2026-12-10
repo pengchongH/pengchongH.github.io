@@ -136,11 +136,11 @@ I am a fourth-year Ph.D. candidate in the [Department of Computer Science](https
 # 💼 Experience
 <div style="display: flex; align-items: center; flex-wrap: wrap; gap: 1.5em 3em; margin: 1em 0;">
   <div style="flex: 0 0 220px; text-align: center;">
-    <img src="images/amazon.png" alt="Amazon" style="width: 200px;">
+    <img src="images/amazon.svg" alt="Amazon" style="width: 200px;">
   </div>
   <div style="flex: 1 1 260px; line-height: 1.9;">
     <strong>Amazon Science</strong><br>
-    Jun 2026 - Sep 2026<br>
+    May 2026 - Aug 2026<br>
     Sunnyvale, CA<br>
     Applied Scientist Intern @ RBKS AI
   </div>
