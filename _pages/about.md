@@ -30,11 +30,17 @@ I am a fourth-year Ph.D. candidate in the [Department of Computer Science](https
 - *2026.03*: &nbsp;🎉🎉 I will join Amazon as an Applied Scientist Intern this summer!
 - *2026.03*: &nbsp;🎉🎉 I won the **Graduate Student Professional Travel Award**!
 - *2026.02*: &nbsp;🎉🎉 Our paper SGAD-SLAM is accepted to **CVPR 2026**!
+
+<details markdown="1">
+<summary style="cursor: pointer; color: #52adc8;">More news</summary>
+
 - *2025.05*: &nbsp;🎉🎉 I won the **Graduate Student Professional Travel Award**!
 - *2025.05*: &nbsp;🎉🎉 Our paper VTGaussian-SLAM is accepted to **ICML 2025**!
 - *2023.09*: &nbsp;🎉🎉 I won the **Graduate Student Professional Travel Award**!
 - *2023.09*: &nbsp;🎉🎉 Our paper DFPrior is accepted to **NeurIPS 2023**!
-- *2022.08*: &nbsp;🎉🎉 I won the **Thomas C. Rumble University Graduate Fellowships**!
+- *2022.08*: &nbsp;🎉🎉 I won the **Thomas C. Rumble University Graduate Fellowship**!
+
+</details>
 
 # 📝 Publications 
 
