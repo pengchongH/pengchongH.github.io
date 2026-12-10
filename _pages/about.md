@@ -132,17 +132,17 @@ I am a fourth-year Ph.D. candidate in the [Department of Computer Science](https
 - *2026.03*, Graduate Student Professional Travel Award, Wayne State University.
 - *2025.05*, Graduate Student Professional Travel Award, Wayne State University.
 - *2023.09*, Graduate Student Professional Travel Award, Wayne State University. 
-- *2022.08*, Thomas C. Rumble University Graduate Fellowships, Wayne State University.
+- *2022.08*, Thomas C. Rumble University Graduate Fellowship, Wayne State University.
 
 
 # 📖 Educations 
-- *2022.09 - Present*, **Ph.D. Candidate**, Department of Computer Science, Wayne State University, Detroit, MI, USA  
-- *2019.09 - 2022.06*, **M.S. in Mathematical Sciences**, Tongji University, Shanghai, China
-- *2014.09 - 2018.06*, **B.S. in Mathematics**, Sichuan University, Chengdu, China  
+- *2022.08 - Present*, **Ph.D. Candidate**, Department of Computer Science, Wayne State University, Detroit, MI, USA  
+- *2019.09 - 2022.06*, **M.S. in Computational Mathematics**, Tongji University, Shanghai, China
+- *2014.09 - 2018.06*, **B.S. in Mathematics and Applied Mathematics**, Sichuan University, Chengdu, China  
 
 
 # 💻 Academic Services 
-- Reviewer for conferences: ICML, NeurIPS, ICLR, CVPR, ICCV, IJCAI, AAAI, AISTATS
+- Reviewer for conferences: ICML, NeurIPS, ICLR, CVPR, ICCV, ECCV, IJCAI, AAAI, AISTATS
 
 # 📄 CV 
 - <a href="images/CV.pdf" target="_blank">CV</a>
