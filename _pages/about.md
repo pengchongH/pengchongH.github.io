@@ -127,6 +127,11 @@ I am a fourth-year Ph.D. candidate in the [Department of Computer Science](https
 
 
 
+# 💼 Experience
+- *2026.05 - 2026.08*, **Applied Scientist Intern**, Amazon (RBKS AI)  
+  Project: *4D Mesh Motion Reconstruction from Monocular Video*
+
+
 # 🎖 Honors and Awards 
 - *2026.04*, Michael E. Conrad Award (Highest Honor at WSU CS Department), Wayne State University.
 - *2026.03*, Graduate Student Professional Travel Award, Wayne State University.
