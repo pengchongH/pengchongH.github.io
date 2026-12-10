@@ -133,12 +133,24 @@ I am a fourth-year Ph.D. candidate in the [Department of Computer Science](https
 - *2025.05*, Graduate Student Professional Travel Award, Wayne State University.
 - *2023.09*, Graduate Student Professional Travel Award, Wayne State University. 
 - *2022.08*, Thomas C. Rumble University Graduate Fellowship, Wayne State University.
+- *2017.12*, Outstanding Student & First-Class Scholarship, Sichuan University.
+- *2017.12*, Outstanding Graduating Student Leader, Sichuan University.
 
 
 # 📖 Educations 
 - *2022.08 - Present*, **Ph.D. Candidate**, Department of Computer Science, Wayne State University, Detroit, MI, USA  
 - *2019.09 - 2022.06*, **M.S. in Computational Mathematics**, Tongji University, Shanghai, China
 - *2014.09 - 2018.06*, **B.S. in Mathematics and Applied Mathematics**, Sichuan University, Chengdu, China  
+
+
+# 📚 Teaching
+**Graduate Teaching Assistant**, Wayne State University
+
+- BE1600 Introduction to Programming and Computation: Python
+- CSC4760 Introduction to Deep Learning
+- CSC4860 Introduction to Computer Vision
+- CSC5825 Introduction to Machine Learning and Applications
+- CSC6580 Design and Analysis of Algorithms
 
 
 # 💻 Academic Services 
