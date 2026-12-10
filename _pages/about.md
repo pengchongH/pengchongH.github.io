@@ -31,7 +31,7 @@ I am a fourth-year Ph.D. candidate in the [Department of Computer Science](https
 - *2026.03*: &nbsp;🎉🎉 I won the **Graduate Student Professional Travel Award**!
 - *2026.02*: &nbsp;🎉🎉 Our paper SGAD-SLAM is accepted to **CVPR 2026**!
 
-<details markdown="1">
+<details markdown="1" style="position: relative; z-index: 1;">
 <summary style="cursor: pointer; color: #52adc8;">More news</summary>
 
 - *2025.05*: &nbsp;🎉🎉 I won the **Graduate Student Professional Travel Award**!
